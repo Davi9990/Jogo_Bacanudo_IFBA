@@ -8,10 +8,10 @@ app.use(cors());
 app.use(express.json());
 
 const db = mysql.createConnection({
-    host: 'localhost',
+    host: 'mysql-m2gw.railway.internal',
     user: 'root',
-    password: 'root',
-    database: 'Jogo_Bacanudo_IFBA'
+    password: 'pPZkaiITCLffKzzIiGlaWuZfteQjvruP',
+    database: 'railway'
 });
 
 db.connect((err) => {
